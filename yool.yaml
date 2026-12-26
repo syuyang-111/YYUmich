@@ -1,0 +1,22 @@
+path: /home/fyp22_yuyang_sun/XJTLUdatasyy/XJTLU
+
+train:
+  - KC/_duoceng/images/train
+  - LDYZP/images/train
+  - LW/images/train
+  - SMF/images/train
+  - STMX/images/train
+  - XZR/images/train
+  - YSJ/images/train
+
+val:
+  - KC/_duoceng/images/val
+  - LDYZP/images/val
+  - LW/images/val
+  - SMF/images/val
+  - STMX/images/val
+  - XZR/images/val
+  - YSJ/images/val
+
+nc: 1
+names: ['defect']

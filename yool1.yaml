@@ -1,0 +1,10 @@
+path: /home/fyp22_yuyang_sun/XJTLUdatasyy/XJTLU/KC/_dadaizhuang
+
+train: images/train   # 这里其实不会用到（可以保留）
+
+val:
+  - images/train
+  - images/val
+
+nc: 1
+names: ['defect']
